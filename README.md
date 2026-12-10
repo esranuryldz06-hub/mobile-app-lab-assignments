@@ -8,6 +8,7 @@ This repository contains completed Kotlin and Jetpack Compose lab assignments wi
 | --- | --- | --- | --- |
 | **Lab 1** | [`lab1-digital-library-management/`](./lab1-digital-library-management) | Digital Library Management System | Kotlin OOP, `data class`, `MutableList`, Higher-Order Functions (`sortedByDescending`, `filter`, `removeAll`) |
 | **Lab 2** | [`lab2-task-list-screen-compose/`](./lab2-task-list-screen-compose) | Static Task List Screen | Android, Jetpack Compose, Material 3 (`Column`, `Row`, `Card`, `Checkbox`, `LinearProgressIndicator`, `@Preview`) |
+| **Lab 3** | [`lab3-task-list-screen-extension/`](./lab3-task-list-screen-extension) | Task List Screen Extension (Dynamic & Interactive) | Jetpack Compose State (`MutableState`, `rememberSaveable`, `toMutableStateList`), `LazyColumn`, `OutlinedTextField`, Custom Colors |
 
 ## Quick Start
 
@@ -32,6 +33,17 @@ To build the debug APK from the terminal:
 ```bash
 cd lab2-task-list-screen-compose
 ./gradlew assembleDebug
+```
+
+### Lab 3 — Task List Screen Extension (Dynamic & Interactive)
+1. Open [`lab3-task-list-screen-extension/`](./lab3-task-list-screen-extension) in **Android Studio**.
+2. Sync Gradle and run the app on an emulator/device (or inspect `TaskListScreen.kt` previews) to test tapping any of the 20 task cards to toggle `isDone` and filtering tasks live via the search bar.
+
+To run unit tests and build the debug APK from the terminal:
+
+```bash
+cd lab3-task-list-screen-extension
+./gradlew testDebugUnitTest assembleDebug
 ```
 
 See each lab's dedicated `README.md` for full architectural details and explanations.
