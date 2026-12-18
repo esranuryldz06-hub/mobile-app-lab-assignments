@@ -10,6 +10,7 @@ This repository contains completed Kotlin and Jetpack Compose lab assignments wi
 | **Lab 2** | [`lab2-task-list-screen-compose/`](./lab2-task-list-screen-compose) | Static Task List Screen | Android, Jetpack Compose, Material 3 (`Column`, `Row`, `Card`, `Checkbox`, `LinearProgressIndicator`, `@Preview`) |
 | **Lab 3** | [`lab3-task-list-screen-extension/`](./lab3-task-list-screen-extension) | Task List Screen Extension (Dynamic & Interactive) | Jetpack Compose State (`MutableState`, `rememberSaveable`, `toMutableStateList`), `LazyColumn`, `OutlinedTextField`, Custom Colors |
 | **Lab 4** | [`lab4-task-details-navigation/`](./lab4-task-details-navigation) | Task Details & Screen Navigation | Jetpack Compose Navigation (`NavHost`, `rememberNavController`, route arguments), `TaskDetailsScreen`, Click-to-Details Flow |
+| **Lab 5** | [`lab5-task-list-animations/`](./lab5-task-list-animations) | Task List & Details — Simple Animations | Jetpack Compose Animations (`Modifier.animateItem()`, `animateColorAsState`), Animated Filtering & Color Transitions |
 
 ## Quick Start
 
@@ -55,6 +56,17 @@ To run unit tests and build the debug APK from the terminal:
 
 ```bash
 cd lab4-task-details-navigation
+./gradlew testDebugUnitTest assembleDebug
+```
+
+### Lab 5 — Task List & Details — Simple Animations
+1. Open [`lab5-task-list-animations/`](./lab5-task-list-animations) in **Android Studio**.
+2. Sync Gradle and run on an emulator/device to test `Modifier.animateItem()` filtering transitions in `LazyColumn`, `animateColorAsState()` card background transitions on checkbox toggle, and navigation to/from `TaskDetailsScreen`.
+
+To run unit tests and build the debug APK from the terminal:
+
+```bash
+cd lab5-task-list-animations
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
